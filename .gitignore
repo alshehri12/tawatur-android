@@ -1,0 +1,37 @@
+# ── Build output ──────────────────────────────────────────────────────────────
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+
+# ── Gradle ────────────────────────────────────────────────────────────────────
+.gradle/
+gradle-app.setting
+
+# ── Android Studio / IntelliJ ─────────────────────────────────────────────────
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+.externalNativeBuild
+.cxx
+/captures
+
+# ── Local config (machine-specific SDK paths — never share) ───────────────────
+local.properties
+
+# ── Signing / keystores ───────────────────────────────────────────────────────
+*.jks
+*.keystore
+keystore.properties
+
+# ── Sensitive ─────────────────────────────────────────────────────────────────
+google-services.json
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
